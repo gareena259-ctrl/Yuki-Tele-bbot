@@ -1,0 +1,14 @@
+{
+  "name": "yuki-cloud-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot that generates single-use invite links with 30-second expiry",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
